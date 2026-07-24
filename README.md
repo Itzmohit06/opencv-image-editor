@@ -58,7 +58,9 @@ You can enter either:
 
 The program also accepts paths wrapped in quotes, such as `"C:\path\to\image.jpg"` or `'images/city.jpg'`. It automatically cleans the input before loading the image, so the user does not need to remove the quotes manually.
 
-If you leave the prompt empty, the program will use the default sample image.
+If you leave the prompt empty, the program will automatically load the default sample image from `images/landscape.jpg`.
+
+The `images/` folder contains the built-in sample images that can be used directly, and the default fallback image is `images/landscape.jpg`.
 
 ## How to Use
 

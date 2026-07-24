@@ -21,7 +21,7 @@ addr = clean_address(input("Enter image address: "))
 
 # If no path is entered, fallback to the default sample image
 if addr == "":
-    addr = resolve_image_path("images/city.jpg")
+    addr = resolve_image_path("images/landscape.jpg")
 else:
     addr = resolve_image_path(addr)
 
